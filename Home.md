@@ -1,1 +1,1 @@
-[1. How to create a new Cypress project]()
+Welcome to the cypress-template wiki!
